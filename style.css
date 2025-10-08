@@ -1,0 +1,360 @@
+header{
+   padding: 5px;
+   font-size: 30px;
+   text-align: center;
+   background-color: black;
+   color: ghostwhite;
+   text-shadow: 0px 0px 7px white, 0px -5px 7px orangered;   
+}
+
+
+body{
+    background: linear-gradient(rgb(255, 0, 0),rgb(255, 123, 0));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+
+#box1{
+    border: 5px solid;
+    width: 750px;
+    padding: 8px;    font-family: public 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: rgb(168, 168, 168);
+    box-shadow: 7px 7px 10px black;
+}
+
+button:hover{
+    background-color: rgb(168, 168, 168);
+}
+
+button:active{
+    background-color: white;
+}
+
+h3{
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    border-bottom-style: dotted;
+    border-bottom-width: 5-x;
+}
+
+h3:hover{
+    text-shadow: 7px 7px 10px black;
+}
+
+#video{
+    position:relative;
+    left: 37%;
+}
+
+#logo {
+    position: fixed; 
+    top: 10px;      
+    right: 10px;    /* 👈 NEW: Locks it 10px from the right edge */
+    left: auto;     /* 👈 GOOD PRACTICE: Remove the conflicting 'left' property */
+    z-index: 101;
+    transition: 0.35s ease;
+
+}
+
+#links{
+    position: relative;
+    top: 10px;
+    background-color: rgb(168, 168, 168);
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px black;
+    padding: 5px;
+    width: 300px
+    
+}
+
+h2{
+    border-bottom: 5px dotted black;
+
+}
+
+#list{
+    background-color: rgb(168, 168, 168);
+    padding: 5px;
+    border: 5px solid black;
+    width: 300px;
+    box-shadow: 7px 7px 10px black;
+}
+
+ul:hover{
+    background-color: rgb(110, 110, 110);
+}
+
+#logo2{
+    position: absolute;
+    top: 55px;
+    right: 20px;
+    border: 5px solid white;
+    background-color: black;
+    box-shadow: 7px 7px 10px black;
+}
+
+#home{
+    position: absolute;
+    bottom: 5px;
+}
+
+a:link{
+    color: rgb(3, 7, 252)
+}
+
+a:hover{
+    color: black;
+}
+
+#schedule {
+    position: absolute;
+    right: 1000px;
+    border: solid black;
+}
+
+#explica{
+    background-color: rgb(168, 168, 168);
+    width: 900px;
+    font-size: 40px;
+    position: absolute;
+    right: 30px;
+    top: 10px;
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px;
+}
+
+#media01{
+    background-color: rgb(110, 110, 110);
+    width: 600px;
+    height: 600px;
+    font-size: 100px;
+    padding: 7px;
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px;
+    position: relative;
+    left: 200px;
+}
+
+#media02{
+    background-color: rgb(110, 110, 110);
+    width: 600px;
+    height: 600px;
+    font-size: 100px;
+    padding: 7px;
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px;
+    position: relative;
+    left: 1000px;
+    bottom: 625px;
+}
+
+#media03{
+    background-color: rgb(110, 110, 110);
+    width: 600px;
+    height: 600px;
+    font-size: 100px;
+    padding: 7px;
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px;
+    position: relative;
+    left: 200px;
+    bottom: 500px;
+}
+
+#media04{
+    background-color: rgb(110, 110, 110);
+    width: 600px;
+    height: 600px;
+    font-size: 100px;
+    padding: 7px;
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px;
+    position: relative;
+    left: 1000px;
+    bottom: 1125px;
+}
+
+#media05{
+    background-color: rgb(110, 110, 110);
+    width: 600px;
+    height: 600px;
+    font-size: 100px;
+    padding: 7px;
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px;
+    position: relative;
+    left: 200px;
+    bottom: 1000px;
+}
+
+#media06{
+    background-color: rgb(110, 110, 110);
+    width: 600px;
+    height: 600px;
+    font-size: 100px;
+    padding: 7px;
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px;
+    position: relative;
+    left: 1000px;
+    bottom: 1629px; 
+}
+
+#media07{
+    background-color: rgb(110, 110, 110);
+    width: 1400px;
+    height: 600px;
+    font-size: 100px;
+    padding: 7px;
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px;
+    position: relative;
+    left: 200px;
+    bottom: 1500px;
+}
+
+#p{
+    font-size: 30px;
+}
+
+#logo{
+    transition: 0.35s ease;
+    position: absolute;
+    top: 3px;
+}
+#logo:hover{
+    transform: scale(1.18);
+}
+
+#event_form{
+    background-color: rgb(168, 168, 168);
+    width: 600px;
+    padding: 10px;
+    border: 5px solid black;
+    box-shadow: 7px 7px 10px black;
+    position: relative;
+    left: 350px;
+    top: 20px;
+}
+
+#li{
+    color: rgb(255,255,255)
+}
+
+/* Lock the logo container to the viewport */
+#menu-logo-container {
+    /* THIS IS THE KEY CHANGE */
+    position: fixed; 
+    top: 10px;
+    left: 10px;
+    z-index: 101; /* Ensure it stays above all other content */
+}
+
+/* ... keep all other menu-related CSS rules below this ... */
+
+/* Styling for the menu buttons */
+.menu-button {
+    background-color: rgb(168, 168, 168);
+    color: black;
+    border: 3px solid orangered;
+    padding: 10px 15px;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 3px 3px 5px black; 
+    margin-bottom: 3px; 
+    border-radius: 0; 
+}
+
+/* Hover and Active states */
+.menu-button:hover {
+    background-color: orangered;
+    color: ghostwhite;
+}
+
+.menu-button:active {
+    background-color: white;
+    color: black;
+}
+
+/* Give the logo a subtle hover/transform effect */
+#logo-img {
+    transition: transform 0.3s ease-in-out;
+}
+
+#logo-img:hover {
+    transform: scale(1.05); 
+}
+
+/* Style the list item to remove any default spacing/bullets */
+#menu li {
+    padding: 0;
+    margin: 0;
+}
+
+/* Menu list styles */
+#menu {
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+    position: absolute; 
+    top: 150px; 
+    left: 0; 
+    background: black; 
+    border: 5px solid orangered; 
+    box-shadow: 7px 7px 10px black; 
+    min-width: 250px;
+    z-index: 100;
+}
+
+/* 1. Menu Container Styles (to position and style the dropdown box) */
+#menu {
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+    position: absolute; 
+    top: 150px; /* Positions it below the 150px logo */
+    left: 0; 
+    /* Aesthetic styles from your theme: */
+    background: black; 
+    border: 5px solid orangered; 
+    box-shadow: 7px 7px 10px black; 
+    min-width: 250px;
+    z-index: 100;
+}
+
+/* 2. Button Base Styles */
+.menu-button {
+    /* Match the gray background from your theme */
+    background-color: rgb(168, 168, 168); 
+    color: black;
+    border: 3px solid orangered;
+    padding: 10px 15px;
+    width: 100%; /* Makes buttons fill the menu width */
+    text-align: left;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 3px 3px 5px black; 
+    margin-bottom: 3px; 
+    border-radius: 0; 
+}
+
+/* 3. Button Hover/Active States */
+.menu-button:hover {
+    background-color: orangered; 
+    color: ghostwhite;
+}
+
+.menu-button:active {
+    background-color: white; 
+    color: black;
+}
+
+/* 4. List Item Style (important for spacing) */
+#menu li {
+    padding: 0;
+    margin: 0;
+}

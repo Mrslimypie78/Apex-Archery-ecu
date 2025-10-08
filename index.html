@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Apex Archery Club</title>
+    <meta name="Apex Archery" content="Archery club webpage">
+    <meta name="keywords">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        html, body {
+            max-width: 100vw;
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+<body>
+<header style="height: 170px;">
+    <h1 style="text-align: center;">Apex Archery</h1>
+    
+    <div id="logo"> 
+        
+        <img id="logo-img" src="apextiger-removebg-preview.png" height="150px" style="cursor:pointer;" onclick="toggleMenu()">
+
+        <ul id="menu" hidden>
+            <li><button class="menu-button" onclick="window.location.href='about.html'">Información de contacto</button></li>
+            <li><button class="menu-button" onclick="window.location.href='schedule.html'">Horario</button></li>
+            <li><button class="menu-button" onclick="window.location.href='media.html'">Media</button></li>
+            <li><button class="menu-button" onclick="window.location.href='events.html'">Eventos</button></li>
+            <li><button class="menu-button" onclick="window.location.href='signup.html'">Registro</button></li>
+            <li><button class="menu-button" onclick="window.location.href='competencia.html'">Registro Eventos</button></li>
+        </ul>
+    </div>
+    
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.hidden = !menu.hidden; 
+        }
+    </script>
+</header>
+    <br>
+    <div style="display: flex; justify-content: center; align-items: center; min-height: 60vh;">
+        <img src="apextiger.jpg" style="width: 500px; height: auto;">
+    </div>
+
+    <h3><b>Acerca de nosotros</b></h3>
+    <br>
+    <!--about us-->
+    <div id="box1">En el corazón de Quito, Ecuador, <b>Apex Archery</b> se alza como el principal club deportivo para los amantes del tiro con arco. Más que un club, somos una comunidad apasionada dedicada a perfeccionar la técnica, fomentar la disciplina y celebrar los logros en este antiguo y fascinante deporte. Desde nuestra fundación, nos hemos distinguido por ofrecer un ambiente de entrenamiento de alto nivel, atrayendo a arqueros de todas las edades y habilidades. Si bien celebramos la participación de todos, nos enorgullece especialmente el excepcional nivel técnico de nuestros miembros, quienes consistentemente demuestran su destreza en competencias locales y nacionales. ¡Ven y descubre por qué somos el punto de referencia del tiro con arco en Quito!
+    </div>
+
+    <div style="height: 80px;"></div> <!-- Adds vertical space -->
+
+
+</body>
+
+</html>

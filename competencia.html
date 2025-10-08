@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Apex Archery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* A nicer background color for the body */
+        body {
+            background-color: #2b2b2b;
+            color: #333;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        /* Main container for the signup form */
+        .signup-container {
+            background: #ffffff;
+            /* A subtle box-shadow for a soft, floating effect */
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px; /* Limits the width on larger screens */
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        /* Styling the main heading */
+        .signup-container h2 {
+            margin-bottom: 25px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        /* Styling input fields and button for a consistent look */
+        .signup-container input, .signup-container button {
+            margin: 10px 0;
+            padding: 12px;
+            width: 100%;
+            box-sizing: border-box; /* Ensures padding doesn't affect the width */
+            font-size: 16px;
+            border-radius: 6px;
+            border: 1px solid #ddd; /* A subtle border for inputs */
+        }
+        
+        /* Styling for the labels */
+        .signup-container label {
+            display: block;
+            margin-top: 15px;
+            text-align: left;
+            font-weight: 400;
+            color: #555;
+        }
+
+        /* Styling the submit button */
+        .signup-container button {
+            background: #1a1a1a;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s ease; /* Smooth transition for hover effect */
+        }
+
+        /* The hover effect for the button */
+        .signup-container button:hover {
+            background: #ff5722; /* A vibrant orange for a nice hover effect */
+        }
+
+        /* Message area for success/error messages */
+        #signupMessage {
+            margin-top: 20px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <h2>Registro para competencia</h2>
+        <form id="signupForm" action="https://script.google.com/macros/s/AKfycbxw0caQlkkAm3HlcgAyQ0_z9kUGgJj70R62YXrM9onu4sbEXiIKHpK8OwpyY3YBnG2s/exec" method="post">
+            <label for="name">Nombre completo:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="id">Número de cédula:</label>
+            <input type="text" id="id" name="id" required>
+
+            <label for="genero">Genero:</label>
+            <input type="text" id="genero" name="genero " required>
+
+            <label for="modalidad">Modalidad:</label>
+            <input type="text" id="modalidad" name="modalidad" required>
+
+            <label for="nacimiento">fecha de nacimiento DD/MM/AA:</label>
+            <input type="text" id="nacimiento" name="nacimiento" required>
+
+            <button type="submit">Registrarse</button>
+        </form>
+    </div>
+
+    <button id="home" onclick="window.location.href='index.html'">Volver al inicio</button>
+
+</body>
+</html>
